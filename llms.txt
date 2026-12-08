@@ -1,0 +1,9 @@
+# /Zah Dental Practice By Dr Jehan Alam/
+
+Canonical Origin: https://haseeb-demo.github.io/zah-dental-practice-by-dr-jehan-alam
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/zah-dental-practice-by-dr-jehan-alam/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/zah-dental-practice-by-dr-jehan-alam/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/zah-dental-practice-by-dr-jehan-alam/robots.txt): Crawler rules and permissions.
